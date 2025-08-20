@@ -20,7 +20,6 @@ import { deleteOrder, exportOrders, getOrder } from "@/services/order";
 import { useNavigate } from "react-router-dom";
 import { useCommonStore } from "@/store/commonStore";
 import { useShallow } from "zustand/shallow";
-import { getLabelByValue } from "@/utils";
 import { downloadBlobFile } from "@/utils";
 import dayjs from "dayjs";
 
